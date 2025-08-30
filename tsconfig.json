@@ -29,6 +29,6 @@
       "@styles/*": ["./src/styles/*"]
     }
   },
-  "include": ["src"],
+  "include": ["src", ".storybook"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

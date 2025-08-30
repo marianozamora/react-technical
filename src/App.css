@@ -1,3 +1,6 @@
+/* Import core components styles */
+@import './components/core/core.css';
+
 /* CSS Custom Properties / Variables */
 :root {
   /* Colors */
@@ -84,9 +87,6 @@
   --breakpoint-lg: 1024px;
   --breakpoint-xl: 1200px;
 }
-
-/* Import core components styles */
-@import './components/core/core.css';
 
 .App {
   text-align: center;

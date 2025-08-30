@@ -36,3 +36,5 @@ coverage/
 out/
 .cache/
 .history/
+*storybook.log
+storybook-static
