@@ -1,0 +1,83 @@
+.range-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.range__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.range__label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.875rem;
+}
+
+.range__required {
+  color: #dc3545;
+  margin-left: 0.25rem;
+}
+
+.range__value {
+  color: #2c5aa0;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.range {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #ddd;
+  outline: none;
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #2c5aa0;
+  cursor: pointer;
+}
+
+.range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #2c5aa0;
+  cursor: pointer;
+  border: none;
+}
+
+.range--error::-webkit-slider-thumb {
+  background: #dc3545;
+}
+
+.range--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.range__labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.range__error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.range__helper {
+  color: #666;
+  font-size: 0.875rem;
+}

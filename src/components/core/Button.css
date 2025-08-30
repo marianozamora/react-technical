@@ -1,0 +1,113 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.button:focus {
+  outline: 2px solid #2c5aa0;
+  outline-offset: 2px;
+}
+
+.button--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.button--loading {
+  color: transparent;
+}
+
+.button--primary {
+  background-color: #2c5aa0;
+  color: white;
+  border-color: #2c5aa0;
+}
+
+.button--primary:hover:not(.button--disabled) {
+  background-color: #1a4480;
+  border-color: #1a4480;
+}
+
+.button--secondary {
+  background-color: #6c757d;
+  color: white;
+  border-color: #6c757d;
+}
+
+.button--secondary:hover:not(.button--disabled) {
+  background-color: #545862;
+  border-color: #545862;
+}
+
+.button--outline {
+  background-color: transparent;
+  color: #2c5aa0;
+  border-color: #2c5aa0;
+}
+
+.button--outline:hover:not(.button--disabled) {
+  background-color: #2c5aa0;
+  color: white;
+}
+
+.button--ghost {
+  background-color: transparent;
+  color: #666;
+  border-color: transparent;
+}
+
+.button--ghost:hover:not(.button--disabled) {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.button--small {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  min-height: 32px;
+}
+
+.button--medium {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  min-height: 40px;
+}
+
+.button--large {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.125rem;
+  min-height: 48px;
+}
+
+.button__spinner {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.button__content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

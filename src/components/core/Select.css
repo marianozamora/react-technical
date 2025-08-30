@@ -1,0 +1,52 @@
+.select-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.select {
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #2c5aa0;
+}
+
+.select--error {
+  border-color: #dc3545;
+}
+
+.select--disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.select__label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.875rem;
+}
+
+.select__required {
+  color: #dc3545;
+  margin-left: 0.25rem;
+}
+
+.select__error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.select__helper {
+  color: #666;
+  font-size: 0.875rem;
+}

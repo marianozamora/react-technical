@@ -1,0 +1,398 @@
+/* Core Components Styles */
+
+/* Button Component */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.button:focus {
+  outline: 2px solid #2c5aa0;
+  outline-offset: 2px;
+}
+
+.button--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.button--loading {
+  color: transparent;
+}
+
+/* Button Variants */
+.button--primary {
+  background-color: #2c5aa0;
+  color: white;
+  border-color: #2c5aa0;
+}
+
+.button--primary:hover:not(.button--disabled) {
+  background-color: #1a4480;
+  border-color: #1a4480;
+}
+
+.button--secondary {
+  background-color: #6c757d;
+  color: white;
+  border-color: #6c757d;
+}
+
+.button--secondary:hover:not(.button--disabled) {
+  background-color: #545862;
+  border-color: #545862;
+}
+
+.button--outline {
+  background-color: transparent;
+  color: #2c5aa0;
+  border-color: #2c5aa0;
+}
+
+.button--outline:hover:not(.button--disabled) {
+  background-color: #2c5aa0;
+  color: white;
+}
+
+.button--ghost {
+  background-color: transparent;
+  color: #666;
+  border-color: transparent;
+}
+
+.button--ghost:hover:not(.button--disabled) {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Button Sizes */
+.button--small {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+  min-height: 32px;
+}
+
+.button--medium {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  min-height: 40px;
+}
+
+.button--large {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.125rem;
+  min-height: 48px;
+}
+
+.button__spinner {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.button__content {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Input Component */
+.input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.input {
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.2s ease;
+  background-color: white;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #2c5aa0;
+}
+
+.input--error {
+  border-color: #dc3545;
+}
+
+.input--disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.input__label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.875rem;
+}
+
+.input__required {
+  color: #dc3545;
+  margin-left: 0.25rem;
+}
+
+.input__error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.input__helper {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+/* Select Component */
+.select-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.select {
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #2c5aa0;
+}
+
+.select--error {
+  border-color: #dc3545;
+}
+
+.select--disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.select__label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.875rem;
+}
+
+.select__required {
+  color: #dc3545;
+  margin-left: 0.25rem;
+}
+
+.select__error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.select__helper {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+/* Range Component */
+.range-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.range__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.range__label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.875rem;
+}
+
+.range__required {
+  color: #dc3545;
+  margin-left: 0.25rem;
+}
+
+.range__value {
+  color: #2c5aa0;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.range {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #ddd;
+  outline: none;
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #2c5aa0;
+  cursor: pointer;
+}
+
+.range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #2c5aa0;
+  cursor: pointer;
+  border: none;
+}
+
+.range--error::-webkit-slider-thumb {
+  background: #dc3545;
+}
+
+.range--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.range__labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.range__error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+
+.range__helper {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+/* Toggle Component */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.toggle__input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle__slider {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  background-color: #ccc;
+  border-radius: 24px;
+  transition: background-color 0.2s ease;
+}
+
+.toggle__input:checked + .toggle__slider {
+  background-color: #2c5aa0;
+}
+
+.toggle__thumb {
+  position: absolute;
+  content: '';
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.toggle__input:checked + .toggle__slider .toggle__thumb {
+  transform: translateX(20px);
+}
+
+.toggle__input:focus + .toggle__slider {
+  box-shadow: 0 0 0 2px #2c5aa0;
+}
+
+.toggle--small .toggle__slider {
+  width: 32px;
+  height: 18px;
+}
+
+.toggle--small .toggle__thumb {
+  height: 14px;
+  width: 14px;
+}
+
+.toggle--small .toggle__input:checked + .toggle__slider .toggle__thumb {
+  transform: translateX(14px);
+}
+
+.toggle--large .toggle__slider {
+  width: 56px;
+  height: 30px;
+}
+
+.toggle--large .toggle__thumb {
+  height: 26px;
+  width: 26px;
+}
+
+.toggle--large .toggle__input:checked + .toggle__slider .toggle__thumb {
+  transform: translateX(26px);
+}
+
+.toggle__label {
+  font-weight: 500;
+  color: #333;
+}
